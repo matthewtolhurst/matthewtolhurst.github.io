@@ -2,7 +2,7 @@
 <body style="margin:0; display:flex; justify-content:center; align-items:center; height:100vh; overflow:hidden;">
 <span id="weekspan"></span>
 <script>
-let termBreakAfterWeek = 8;
+//let termBreakAfterWeek = 6;
 let termNumberOfWeeks = 13;
 //let termStartDate = "2025-08-04";
 let term1StartWeek = 8;
@@ -45,6 +45,7 @@ function getWeeksSinceEpoch(date, epoch = new Date("1970-01-04T14:00:00Z")) {
 let weekInYear = getWeekInYear(new Date());
 let termStartWeek = term1StartWeek;
 let termNumber = 1;
+let termBreakAfterWeek = term1BreakAfterWeek;
 if (weekInYear >= 26){
   termStartWeek = term2StartWeek;
   termNumber = 2;
